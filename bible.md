@@ -204,10 +204,24 @@ Lessons:
 
 Clean takes worth keeping: June welcome `NhHnB5wg9IHD8b8hmVha`, June handover `51ra2SuYNDnumJQptktp`, June quick round `jnQbgq3gd1a04AtD5ubN`, Kit verdict `KQjbKHIJRPPFPlKTzrvd`.
 
+## Wan 3.0 voice test (3 December 2026)
+
+Wan 3.0 element2video, standard, 720p, still as Image 1 and the voice as Audio 1 (voice_reference), length fitted to the line, 40 credits a second.
+
+| Clip | OpenArt resource | Words | Picture | Median pitch | Reference pitch |
+|---|---|---|---|---|---|
+| June, corrections line, 13 s | `NXRKlDTebdL1OMD7nTSp` | Exact | Passes, steady | 180 Hz | 198 Hz |
+| Kit, change-my-mind line, 12 s | `Toxm5j82xfJCRsRCtvNB` | Exact | Passes, steady | 150 Hz | 131 to 135 Hz |
+
+Wan holds the picture (eight clips out of eight so far) and says the words, but it does not hold the voice: pitch is about 10% off the reference on both hosts, and it also differs from Wan's own earlier clips (June 172 Hz, Kit 136 Hz). Vivix W1 stays within 3 Hz of the reference. To be confirmed by ear.
+
+Working conclusion: one model has to make every spoken line or each host ends up with two voices. That model is Vivix W1. On-camera shots are Vivix W1 with the picture check and re-rolls; voice-over is Vivix W1 audio only.
+
 ## Open items
 
-- Decide how much of each episode shows a host talking on camera, and which model makes those shots.
-- Test whether Wan 3.0 holds a voice from a reference clip.
+- Confirm by ear that the Wan voices differ from the Vivix ones.
+- Build the generate, check and re-roll loop for on-camera lines.
+- Research and script the pilot.
 
 ### Audition lines (approved)
 
