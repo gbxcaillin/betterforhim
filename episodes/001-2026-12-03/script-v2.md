@@ -63,7 +63,7 @@ Guest: Tock, the wind-up tin robot.
 | H4 | JUNE | vo | When prices in the shops rise too fast, the bank lifts the rate. Borrowing costs more, so people and businesses spend less, and prices slow. It is a brake. |
 | H5 | JUNE | vo | When the economy is too slow, it lowers the rate. The hard part is the delay. It takes a year or more to feel, like steering a very long ship. |
 | H6 | TOCK | cam | Checking. Prices go up, so money costs more, so people buy less, so prices calm down. |
-| H7 | JUNE | cam | That is it. Correct on the first wind. |
+| H7 | JUNE | cam | That is it. Correct on the first turn of the key. |
 | H8 | KIT | cam | He got that faster than I did. |
 
 ## 5. On the calendar

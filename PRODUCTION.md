@@ -9,6 +9,7 @@ One line is one generated clip. Mark each line with the host, whether it is on c
 - Keep a line to 13 seconds or less: about 31 words for June (2.4 words a second), about 34 for Kit (2.6).
 - Clip length is the word count divided by the host's pace, plus one second, rounded up. Never leave slack: a clip longer than its line gets padded with gibberish or a repeated sentence.
 - Write figures as spoken words ("twenty thirty-one"), and list them as digits for the checker.
+- Avoid words that are spelled one way and said two ways (wind, lead, read, live, tear, close, minute, bow, row). The voice model picks one and cannot be steered. Reword the line. Check foreign words and names by ear.
 - Standing lines (welcome, corrections, quick-round intro, sign-off) are made once and reused. Clean takes are listed in `bible.md`.
 
 ## 2. Generate on Vivix W1
