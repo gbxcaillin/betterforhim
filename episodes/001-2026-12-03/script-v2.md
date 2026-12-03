@@ -81,7 +81,7 @@ Guest: Pip, the wooden bird who carries the post.
 | K7 | JUNE | vo | They were cross about two things, a costly licence and no vote. They lost the fight, poor things. But within a year they had a vote, for 1 pound. |
 | K8 | KIT | vo | So picture Sully at five months old on the goldfields. He's in a tent, and his dad can't vote. By the time he's two, his dad can. By secret ballot! |
 | K9 | JUNE | vo | And one more, because I like it. On this date in 1992, an engineer in England sent the very first text message. It said Merry Christmas. |
-| K10 | JUNE | cam | And the man who got it was at a party, dear. He never replied. |
+| K10 | JUNE | cam | And the man who got it was at a party. He never wrote back. |
 | K11 | KIT | cam | Thirty-four years on, still the most relatable thing in the history of technology. |
 
 ## 6. Quick round
