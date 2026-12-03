@@ -127,10 +127,27 @@ Results (checked by frame strip, loudness and transcription; voice quality still
 | June, Wan 3.0 | `R27GIjkXg38Ctxg9wp10` | Exact | Stable | -7.0 LUFS, needs turning down |
 | Kit, Wan 3.0 | `6bXYy05v9JLlqiFKgOUe` | Exact | Stable | -7.0 LUFS, needs turning down |
 
+## Voice lock (3 December 2026)
+
+Vivix W1 chosen for both voices. Voice references are the chosen audition clips, trimmed under 15 seconds (the model rejects longer audio) and uploaded to OpenArt:
+
+| Host | Voice reference upload | Source clip |
+|---|---|---|
+| June | `22RdlBBufAdbGuqAoPad` | `8HL2tBLGRs3bb3YgyPuo`, 1.8 s to 14.3 s |
+| Kit | `muWq0rmNSgz23t1UXFoW` | `C5hmFR5FMOFrQBzEtWUQ`, 0.6 s to 14.2 s |
+
+Consistency test: a new line per host, element2video with the still as Image 1 and the voice as Audio 1 (audioRole voice_reference), 15 s, 720p, 90 credits a clip. Results `4hNsgaVMH1Ixsxg3x3MB` (June) and `r21BIf4EKXOA0pCjej6l` (Kit).
+
+- Words: exact on both.
+- Voice: median pitch within 3 Hz of the reference on both (June 195 against 198, Kit 135 against 131). Still to be confirmed by ear.
+- Picture: not reliable. June shows a ghost double and a stray glass for the first five seconds; Kit is reframed with a doubled mic arm. "Nothing enters or leaves the frame" in the prompt did not prevent it.
+
+Working conclusion: Vivix W1 with a voice reference is the dialogue audio source. Its picture is discarded. Host picture comes from a one-time kit of stable loops cut to the audio.
+
 ## Open items
 
-- Choose the dialogue model from the audition clips.
-- Lock each host's voice by reusing the chosen clip as an audio reference.
+- Confirm the locked voices by ear.
+- Decide how the hosts appear on screen: reusable loops without exact lip-sync, or lip-synced clips on a steadier model at a higher price.
 
 ### Audition lines (approved)
 
