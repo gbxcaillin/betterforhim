@@ -73,6 +73,7 @@ def rows(ep):
 def main(ep, out, only):
     d = json.load(open(f"{ep}/direction.json"))
     os.makedirs(out, exist_ok=True)
+    ids = json.load(open(f"{ROOT}/scripts/hosts.json"))
     vids = []
     for lid, host, shot, text in rows(ep):
         if only and lid not in only or not only and lid in d.get("recorded", []):
@@ -87,8 +88,8 @@ def main(ep, out, only):
                 "prompt": SHOT[host].format(feel=d["feel"].get(lid, FEEL[host]), line=say),
                 "duration": dur, "resolution": "720p", "aspectRatio": "16:9", "enhancePrompt": False,
                 "visualReferences": [
-                    {"type": "image", "id": img.split("/")[-1], "url": CDN + img, "label": "Image 1"},
-                    {"type": "audio", "id": voice.split("/")[-1], "url": CDN + voice, "label": "Audio 1", "audioRole": "voice_reference"}]}}})
+                    {"type": "image", "id": ids[key]["openart"]["image"], "url": CDN + img, "label": "Image 1"},
+                    {"type": "audio", "id": ids[key]["openart"]["voice"], "url": CDN + voice, "label": "Audio 1", "audioRole": "voice_reference"}]}}})
     json.dump(vids, open(f"{out}/video-requests.json", "w"), indent=1)
     pics = [{"name": k, "request": {"model": "nano-banana-pro", "mode": "text2image", "params": {
         "prompt": STYLE.format(scene=v), "imageCount": 1, "aspectRatio": "16:9", "resolution": "1K"}}}

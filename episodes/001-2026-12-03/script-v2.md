@@ -11,7 +11,8 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 | Line | Host | Shot | Words |
 |---|---|---|---|
 | C1 | JUNE | cam | This is The Sullivan Test, from a shelf in Melbourne. I'm June. Every week we take the news as it happened and ask one thing. Does it reach Sully? |
-| C2 | KIT | cam | I'm Kit. Sully is nearly six months old. He starts school in 2031, he's 18 in 2044 and 30 in 2056. And in February he's off to Japan. |
+| C2 | KIT | cam | And I'm Kit. Sully is nearly six months old, and every story gets measured against him. |
+| C2b | KIT | vo | He starts school in 2031, he's 18 in 2044 and 30 in 2056. And in February he's off to Japan. |
 | C3 | JUNE | vo | This week. Australia kept its measles free status while other countries lost theirs. And home prices here fell faster than at any time in forty years. |
 | C4 | KIT | cam | Plus a horse that eats carrots out of shoes, a fight over a mining licence, and the first text message ever sent. June, start us off. |
 

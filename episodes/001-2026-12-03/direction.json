@@ -39,7 +39,6 @@
   "K11"
  ],
  "say": {
-  "C2": "I'm Kit. Sully is nearly six months old. He starts school in twenty thirty-one, he's eighteen in twenty forty-four and thirty in twenty fifty-six. And in February he's off to Japan.",
   "A1": "What do we actually know? On Monday, Australia's Centre for Disease Control confirmed the country has kept its status as free of measles, along with twenty-eight others in our region.",
   "A2": "That is not true everywhere. Last month the United States and Mexico lost the same status after long outbreaks. The World Health Organization says fifty-nine countries had large outbreaks last year.",
   "A3": "The long view is better than that sounds. Worldwide, measles does less harm than at any time ever measured. But vaccination has stopped rising, at eighty-four percent for a first dose.",
@@ -59,7 +58,8 @@
   "G1": "I can, and it is local. Researchers at the Murdoch Children's Research Institute followed thousands of Melbourne children, recruited at their twelve month vaccinations.",
   "G2": "Food allergy at age six has fallen thirty-one percent in about a decade, mostly peanut and cashew. It follows a change in advice, to offer those foods in the first year.",
   "N1": "Sully. It's Kit. You're eighteen, it's twenty forty-four, and I'm probably missing an eye by now. Worth it.",
-  "N4": "And up the road, a hundred and seventy-two years earlier, some miners lost a fight and won the argument. Remember that one. It happens more often than you'd think."
+  "N4": "And up the road, a hundred and seventy-two years earlier, some miners lost a fight and won the argument. Remember that one. It happens more often than you'd think.",
+  "C2b": "He starts school in twenty thirty-one, he's eighteen in twenty forty-four and thirty in twenty fifty-six. And in February he's off to Japan."
  },
  "feel": {
   "C1": "warm, motherly and welcoming, smiling as she talks, like a grandmother gathering the family round at the start of the evening",
@@ -95,7 +95,8 @@
   "N3": "tender and thoughtful, hopeful at the end, talking to a grown-up friend he loves",
   "N4": "tender and quietly sure, passing on something worth keeping",
   "N5": "warm, motherly and content, a soft goodnight",
-  "N6": "warm and bright, a fond sign-off"
+  "N6": "warm and bright, a fond sign-off",
+  "C2b": "bright, friendly and quick, counting the years off with relish"
  },
  "picture": {
   "C3": "paper",
@@ -129,7 +130,8 @@
   "Q6": "table",
   "Q7": "table",
   "G2": "highchair",
-  "G3": "highchair"
+  "G3": "highchair",
+  "C2b": "chart"
  },
  "pictures": {
   "paper": "A folded newspaper with plain blank grey columns and a pair of round reading glasses on a small wooden nursery desk beside a thimble, in warm evening lamp light, a window with a dusk sky behind.",
@@ -151,7 +153,8 @@
   "kinder": "An empty kindergarten room in morning light: a low round table with tiny chairs, wooden blocks on a rug, a row of small coat pegs with little bags, and plain paintings of coloured shapes on the wall.",
   "servers": "A long dark hall of tall computer cabinets with rows of tiny teal and amber lights, one aisle left unlit, and a single wooden chair at the end under a pool of light.",
   "table": "A long conference table at dusk in a grand empty room with many empty chairs around it and a row of small plain single-colour flags with no emblems down its middle, tall windows behind.",
-  "highchair": "A wooden high chair at a kitchen table in morning light, its tray holding a small bowl, a baby spoon and toast fingers spread with peanut butter, a jar with a plain blank label beside it."
+  "highchair": "A wooden high chair at a kitchen table in morning light, its tray holding a small bowl, a baby spoon and toast fingers spread with peanut butter, a jar with a plain blank label beside it.",
+  "chart": "A child's height chart on a nursery wall: a tall narrow strip of cream paper painted with a climbing vine, a giraffe and small birds, with a few short pencil marks low down near the skirting board and the rest still empty, a wooden toy block on the floor beside it, warm evening light."
  },
  "banner": {
   "C1": "The Sullivan Test",
