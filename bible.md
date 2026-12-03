@@ -170,10 +170,30 @@ Vivix W1 element2video, 15 s, 720p, with three references: the still (Image 1), 
 
 One clean take out of two. Vivix W1 gets the voice and words right every time so far; the picture is a coin toss and has to be checked clip by clip.
 
+Verdict: June's anchored clip approved as well synced.
+
+## Keep-rate sample (3 December 2026)
+
+Twelve reusable show lines (six a host: welcome, corrections, handover, quick round, good news, sign-off, verdict lines, note to Sullivan), Vivix W1 element2video, anchored as above, all at 15 s. Then the five lines with bad words re-run with the clip length fitted to the line and the instruction "says exactly these words once, with nothing added before, between or after them, then closes her mouth and stays silent".
+
+| Run | Clips | Words exact | Picture passes the check | Clean on both |
+|---|---|---|---|---|
+| First pass, all 15 s | 12 | 6 | 4 | 3 |
+| Re-run, length fitted | 5 | 5 | 1 (3 hold the shot by eye) | 1 to 3 |
+
+Lessons:
+
+- A line shorter than the clip gets padded with gibberish or a repeated sentence. Fit `duration` to the line (June about 2.4 words a second, Kit about 2.6) and tell the model to say the words once and stop. That fixed the words in five out of five.
+- Numbers are fragile for Kit. "five in twenty thirty-one, eighteen in twenty forty-four" stumbled at 15 s and was exact at 14 s with the stop instruction.
+- The picture is the weak point: cuts to a close-up, a ghosted dissolve, a stray object, or a steady shot at a slightly different framing. About one clip in three or four is clean.
+- `scripts/picture_check.py` catches cuts and big reframes reliably. Small artefacts, such as a faint ghost or an added mug, sit near its threshold and still need an eye.
+
+Clean takes worth keeping: June welcome `NhHnB5wg9IHD8b8hmVha`, June handover `51ra2SuYNDnumJQptktp`, June quick round `jnQbgq3gd1a04AtD5ubN`, Kit verdict `KQjbKHIJRPPFPlKTzrvd`.
+
 ## Open items
 
-- Judge by eye whether June's anchored clip is synced well enough.
-- If yes: measure the keep rate on a larger sample and add an automatic picture check so failed clips are re-rolled.
+- Decide how much of each episode shows a host talking on camera, and which model makes those shots.
+- Test whether Wan 3.0 holds a voice from a reference clip.
 
 ### Audition lines (approved)
 
