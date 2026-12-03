@@ -33,11 +33,13 @@ SHOT = {
              "She speaks in the voice of Audio 1, but {feel}. Her delivery is conversational and flowing, at a natural lively pace "
              "with no long pauses. She says exactly these words once, with nothing added before, between or after them, then closes "
              "her mouth and stays silent: \"{line}\" Audio: her voice only, close and clear, in a quiet room. No music."),
-    "KIT": ("Animate Image 1 exactly as painted. The first frame is Image 1 itself and the picture stays a flat hand-painted gouache "
-            "illustration with visible brushwork throughout, never a three-dimensional render: the same teddy bear in his teal scarf "
-            "in the same green armchair, the same framing, standing lamp, yellow wallpaper, toy chest, cotton reel microphone and "
-            "notebook, a locked-off camera and one continuous take with no cuts, no change of angle, no zoom, no dissolves and no "
-            "added objects. The room behind him never changes. Only the bear moves: his small stitched mouth opens and closes clearly "
+    "KIT": ("A single static shot that never changes. Animate Image 1 exactly as painted: the first frame is Image 1 itself and "
+            "every later frame keeps the identical composition and the same warm evening light, a flat hand-painted gouache "
+            "illustration with visible brushwork, never a three-dimensional render. The teddy bear in his teal scarf stays in the "
+            "green armchair on the right of the frame, with the standing lamp, the toy chest, the small cotton reel and the notebook "
+            "on the left and plain yellow wallpaper behind. The camera is locked off for the whole clip: no cuts, no zoom, no change "
+            "of angle, no mirroring, no dissolves. Nothing is added: no window, no curtains, no shelves, no cups, no second "
+            "microphone, no microphone on an arm or stand. Only the bear moves: his small stitched mouth opens and closes clearly "
             "with each word, lips in sync with the words, his head tilts and his button eyes blink. He talks in the exact voice of "
             "Audio 1, {feel}. No long pauses. He says exactly these words once, with nothing added before, between or after them, "
             "then closes his mouth and stays silent: \"{line}\" Audio: his voice only, close and clear, in a quiet room. No music."),
