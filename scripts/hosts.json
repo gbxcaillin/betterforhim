@@ -33,12 +33,30 @@
   },
   "teddy": {
     "name": "Kit (teddy, look test)",
-    "still": "stills/toys/teddy.jpg",
+    "still": "stills/toys/teddy-studio.jpg",
     "pitch_hz": 133,
     "words_per_second": 2.6,
     "openart": {
-      "image": "nsL4gu6UH2qtiN09IOAL",
+      "image": "kTrHj8KqqWEMO0z39G82",
       "voice": "muWq0rmNSgz23t1UXFoW"
+    }
+  },
+  "tock": {
+    "name": "Tock (wind-up tin robot, How it works)",
+    "still": "stills/toys/tock-studio.jpg",
+    "pitch_hz": 158,
+    "words_per_second": 2.5,
+    "openart": {
+      "image": "MZBG6YA7Cn4wLMZ5U4Bd"
+    }
+  },
+  "pip": {
+    "name": "Pip (wooden postal bird, On the calendar)",
+    "still": "stills/toys/pip-studio.jpg",
+    "pitch_hz": 208,
+    "words_per_second": 2.6,
+    "openart": {
+      "image": "RlXgRFPdZXCpUBOQ7IYA"
     }
   }
 }
