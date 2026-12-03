@@ -144,10 +144,23 @@ Consistency test: a new line per host, element2video with the still as Image 1 a
 
 Working conclusion: Vivix W1 with a voice reference is the dialogue audio source. Its picture is discarded. Host picture comes from a one-time kit of stable loops cut to the audio.
 
+## Option 1 demo (3 December 2026)
+
+Silent host loops on Wan 3.0 image2video, 720p, standard, start frame and end frame both set to the approved still so each loop closes on itself. 40 credits a second.
+
+| Loop | Length | OpenArt resource |
+|---|---|---|
+| June talking | 10 s | `c2uks69o75AQquS5M0DT` |
+| June listening | 6 s | `ykIjDyP3Bt5SwBnZjSIo` |
+| Kit talking | 10 s | `ZPUtcJlUaybhUJMPrbbU` |
+| Kit listening | 6 s | `9JZh7AN2gcuKpumqtFy8` |
+
+All four held the framing and the painted look. `scripts/demo_cut.py` cuts them to the four Vivix W1 voice clips with a title, name tags and a verdict card: 62 seconds, 1280x720, yuv420p, -16.2 LUFS.
+
 ## Open items
 
-- Confirm the locked voices by ear.
-- Decide how the hosts appear on screen: reusable loops without exact lip-sync, or lip-synced clips on a steadier model at a higher price.
+- Decide between option 1 (loops, no exact lip-sync) and option 2 (lip-synced clips on Wan 3.0) after watching the demo.
+- If option 1: widen the loop kit (two-shot, thinking, reacting, a second talking loop per host) so repeats are not noticeable over 20 minutes.
 
 ### Audition lines (approved)
 
