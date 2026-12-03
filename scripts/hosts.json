@@ -4,13 +4,41 @@
     "still": "stills/june.jpg",
     "pitch_hz": 198,
     "words_per_second": 2.4,
-    "openart": {"image": "JSah5PrmlEejl8yLjtaM", "video": "c2uks69o75AQquS5M0DT", "voice": "22RdlBBufAdbGuqAoPad"}
+    "openart": {
+      "image": "JSah5PrmlEejl8yLjtaM",
+      "video": "c2uks69o75AQquS5M0DT",
+      "voice": "22RdlBBufAdbGuqAoPad"
+    }
   },
   "kit": {
     "name": "Kit Navarro",
     "still": "stills/kit.jpg",
     "pitch_hz": 133,
     "words_per_second": 2.6,
-    "openart": {"image": "67OX8YsiGCdW8yvblDoT", "video": "ZPUtcJlUaybhUJMPrbbU", "voice": "muWq0rmNSgz23t1UXFoW"}
+    "openart": {
+      "image": "67OX8YsiGCdW8yvblDoT",
+      "video": "ZPUtcJlUaybhUJMPrbbU",
+      "voice": "muWq0rmNSgz23t1UXFoW"
+    }
+  },
+  "doll": {
+    "name": "June (grandma doll, look test)",
+    "still": "stills/toys/doll.jpg",
+    "pitch_hz": 198,
+    "words_per_second": 2.4,
+    "openart": {
+      "image": "2oHRItJdg5EEbA6YgkGV",
+      "voice": "22RdlBBufAdbGuqAoPad"
+    }
+  },
+  "teddy": {
+    "name": "Kit (teddy, look test)",
+    "still": "stills/toys/teddy.jpg",
+    "pitch_hz": 133,
+    "words_per_second": 2.6,
+    "openart": {
+      "image": "nsL4gu6UH2qtiN09IOAL",
+      "voice": "muWq0rmNSgz23t1UXFoW"
+    }
   }
 }
