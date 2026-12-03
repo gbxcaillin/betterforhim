@@ -33,16 +33,16 @@ Fact and interpretation never come from the same voice.
 - Manner: dry, precise, unhurried. Removes adjectives. Attributes every claim.
 - Line she returns to: "What do we actually know?"
 - Flaw: sceptical to the point of dismissing things. Kit pulls her back.
-- Voice direction: woman in her sixties, low, dry, unhurried, measured newsroom delivery, a little warmth under the reserve. Accent: to be confirmed.
+- Voice direction: woman in her sixties, low, dry, unhurried, measured newsroom delivery, a little warmth under the reserve. Accent: neutral international English, not strongly regional.
 
 ### Kit Navarro: "What it means for him"
 
 - Long-range forecaster with an actuarial bent, thirties.
 - Lens: future. Sullivan at 5, 18 and 30. Base rates, ranges, probabilities.
 - Manner: warm, curious, quick, thinks out loud, comfortable saying "I don't know".
-- Line Kit returns to: "So where is he when this lands?"
-- Flaw: sees long-term significance everywhere. June pulls Kit back.
-- Voice direction: thirties, warm, curious, quick, conversational, bright but not excitable. Gender and accent: to be confirmed.
+- Line he returns to: "So where is he when this lands?"
+- Flaw: sees long-term significance everywhere. June pulls him back.
+- Voice direction: man in his thirties, warm, curious, quick, conversational, bright but not excitable. Male. Accent: neutral international English, not strongly regional.
 
 ## The Sullivan Test (verdict)
 
@@ -95,13 +95,19 @@ Stylised editorial illustration: warm, hand-painted, slightly textured, soft eve
 5. Cut to the audio with ffmpeg. Check the frame strip, silences, loudness and pixel format before sending.
 6. Deliver the file for review.
 
+## Tooling decisions (3 December 2026)
+
+- ElevenLabs is on the free tier: 10,000 characters a month, 7,063 left this month. One episode is about 18,000 characters, so it cannot carry the show. Voices come from OpenArt unless the plan is upgraded.
+- OpenArt: project "Personal Project", folder "The Sullivan Test". Balance 95,748 credits on the day.
+- Look test: Nano Banana Pro, text2image, 16:9, 1K, 40 credits an image.
+- Reference prices for 30 seconds of talking host with sound: Seedance 2.5 Draft 480p element2video 1,810 credits; Wan 3.0 standard 720p element2video 1,200 credits; Vivix W1 720p is listed at 5 credits a second (about 150).
+
 ## Open items
 
-- Accent for both hosts, and Kit's gender.
-- Audition lines for the voice previews (proposed below).
-- OpenArt project and folder for the visual kit.
+- Pick the host portraits and the studio still.
+- Choose the dialogue model after an audition clip per host.
 
-### Proposed audition lines
+### Audition lines (approved)
 
 These are placeholder scenarios, not real news.
 
