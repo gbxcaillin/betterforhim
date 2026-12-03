@@ -102,10 +102,26 @@ Stylised editorial illustration: warm, hand-painted, slightly textured, soft eve
 - Look test: Nano Banana Pro, text2image, 16:9, 1K, 40 credits an image.
 - Reference prices for 30 seconds of talking host with sound: Seedance 2.5 Draft 480p element2video 1,810 credits; Wan 3.0 standard 720p element2video 1,200 credits; Vivix W1 720p is listed at 5 credits a second (about 150).
 
+## Approved stills (3 December 2026)
+
+All in OpenArt, Personal Project, folder "The Sullivan Test". Nano Banana Pro.
+
+| Asset | Pick | OpenArt resource | Notes |
+|---|---|---|---|
+| June | A | `ItJG1UpW2VepI2DzdHpo` (original), `2oPmmK3MLGBSHORXQxpE` (2K edit) | Paper border cropped locally to 1920x1080 and uploaded as `JSah5PrmlEejl8yLjtaM` for start frames |
+| Kit | B | `yRiqrzdo6oHoR8oRvh6I` (original), `67OX8YsiGCdW8yvblDoT` (2K edit, borderless, notebook repainted as plain curves) | Use the 2K edit as start frame |
+| Studio | A | `B9u78Lb9qsBjVGVIcAEi` (original), `0zvixucV0EKyW8IlA4L1` (2K edit, evening relight) | Still has a paper border; crop before use |
+
+Lesson: Nano Banana Pro paints a white paper border on "gouache painting" prompts and an edit pass does not reliably remove it. Crop locally, or say "full-bleed, the painting runs to every edge" in the first prompt.
+
+## Voice audition (3 December 2026)
+
+Each host speaks a 15 second cut of the approved line, image2video from the approved still, 720p, on two models: Vivix W1 (75 credits a clip) and Wan 3.0 standard (600 credits a clip). Vivix W1 tops out at 15 seconds a clip, so an episode on it is about 80 clips.
+
 ## Open items
 
-- Pick the host portraits and the studio still.
-- Choose the dialogue model after an audition clip per host.
+- Choose the dialogue model from the audition clips.
+- Lock each host's voice by reusing the chosen clip as an audio reference.
 
 ### Audition lines (approved)
 
