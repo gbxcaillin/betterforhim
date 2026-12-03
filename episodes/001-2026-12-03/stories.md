@@ -89,6 +89,7 @@ Editorial rule 1 asks for two independent sources per fact. These lines do not m
 
 | Line | Gap | Fix |
 |---|---|---|
+| A2 | Later research for the week of 16 November has Poland's defence minister reporting 2 missiles and a drone at three named sites, with Chmielek only in the first reports. The script says 3 missiles near Chmielek | Rewrite A2 from the Polish ministry's account before recording |
 | A2, A3, A10 | The strike details, the Kharkiv toll and the Kushner remark came through one AP story and one roundup | Open the Reuters and BBC originals |
 | B2 to B7 | One secondary source read; the essay itself was not opened | Read the essay and quote from it directly |
 | B9 | The critics' case was seen only as a newsletter headline | Find and read one named critic, or cut the sentence |
