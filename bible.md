@@ -48,6 +48,39 @@ Fact and interpretation never come from the same voice.
 - Flaw: sees long-term significance everywhere. June pulls him back.
 - Voice direction: man in his thirties, warm, curious, quick, conversational, bright but not excitable. Male. Accent: neutral international English, not strongly regional.
 
+## Guest toys (approved 3 December 2026)
+
+The shelf fills up as he grows. A small recurring cast joins June and Kit, each tied to one segment. A nursery gains toys over the years, so this is the same idea as the hosts ageing.
+
+Rules:
+
+1. Regulars, not strangers. Two or three at a time. A new regular needs a still, a locked voice and a clean lip-sync test before it goes in a script.
+2. Guests never score a story. Reach, When, Direction and Confidence stay with Kit, and the facts stay with June.
+3. A guest speaks for 30 to 45 seconds at most, three or four lines, always in conversation with June or Kit.
+4. Guests age too, at their own rate.
+5. Plain voices. Every guest speaks neutral international English like the hosts. A souvenir toy is a character, never an accent: the object carries the place.
+6. The privacy rules apply to guests as they do to hosts.
+
+### Tock: How it works
+
+- A wind-up tin robot with one key in his back. He asks the literal question a main story left hanging, and repeats the answer back to check it.
+- Manner: exact, deadpan, pleased when something adds up. Starts with "Query." and confirms with "Checking."
+- Why he is here: he frees Kit from playing the fool, and June has someone to explain to.
+- Ageing: the paint chips, the tin dulls and spots with rust, the key is replaced by one that does not match.
+- Voice direction: a light, even, precise male voice, gently clipped, deadpan but friendly, a natural human voice with no electronic effect. Accent: neutral international English.
+
+### Pip: On the calendar
+
+- A small painted wooden bird with a canvas satchel of blank postcards. She carries the post, so she knows what day it is everywhere.
+- Manner: brisk, cheerful, loves a detail. Opens with "On the calendar."
+- She brings the special day somewhere in the world. June keeps this week in history, and Kit keeps "if Sully had been this age then".
+- Ageing: the paint wears at the beak and wing tips, the satchel frays and fills.
+- Voice direction: a woman in her forties, bright, brisk and cheerful, a storyteller's lift. Accent: neutral international English.
+
+### Souvenir toys
+
+One toy comes home from each trip and joins the shelf in the first episode after it. It speaks only when a story is about its place, under the same rules as any guest. Over eighteen years the shelf becomes a record of where he has been. The list is in `travel.md`.
+
 ## The Sullivan Test (verdict)
 
 Every story closes with the same four lines, spoken by Kit and shown on a card:
@@ -64,8 +97,8 @@ Every story closes with the same four lines, spoken by Kit and shown on a card:
 | 1 | Cold open: the week in two sentences | 0:40 | June |
 | 2 | Main story one: facts, projection, verdict | 2:30 | June, then Kit |
 | 3 | Main story two | 2:30 | June, then Kit |
-| 4 | How it works: one idea behind this week's news, explained plainly | 1:45 | Kit asks, June explains |
-| 5 | On the calendar: a special day somewhere this week, and this week in history | 1:30 | Kit, then June |
+| 4 | How it works: one idea behind this week's news, explained plainly | 1:45 | Tock asks, June explains |
+| 5 | On the calendar: a special day somewhere this week, and this week in history | 1:30 | Pip, then June and Kit |
 | 6 | Quick round: three headlines, one line and a verdict each | 1:15 | Both |
 | 7 | One good-news story, scored the same way | 1:00 | Both |
 | 8 | Note to Sully: one thing from this week, addressed to him at 18 | 0:45 | Alternates |

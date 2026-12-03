@@ -2,7 +2,7 @@
 
 Status: test script in the short format, for sign-off. Nothing has been recorded.
 
-What changed from version 1: about 12 minutes instead of 19, two main stories instead of three, scored for a child in Melbourne, the toys presenting, a How it works segment, an On the calendar segment, and no counts of people dying. Version 1 stays in `script.md` for comparison.
+What changed from version 1: about 12 minutes instead of 19, two main stories instead of three, scored for a child in Melbourne, the toys presenting, a How it works segment with Tock the robot, an On the calendar segment with Pip the bird, and no counts of people dying. Version 1 stays in `script.md` for comparison.
 
 Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` is the voice over a story picture. Line limits as in PRODUCTION.md.
 
@@ -53,27 +53,33 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 
 ## 4. How it works: an interest rate
 
+Guest: Tock, the wind-up tin robot.
+
 | Line | Host | Shot | Words |
 |---|---|---|---|
-| H1 | KIT | cam | June. You said the bank raised its rate. I'm a bear of modest education. What actually is an interest rate? |
+| H1 | TOCK | cam | Query. June said the bank raised its rate. I am a tin robot with one key and no savings. What is an interest rate? |
 | H2 | JUNE | vo | It is the price of borrowing money. Borrow 100 dollars for a year at 5 percent, and you give back 105. The extra 5 is rent on the money. |
 | H3 | JUNE | vo | The Reserve Bank sets one rate, the cash rate, for money that banks lend each other overnight. Every other rate in the country, home loans included, follows it up and down. |
 | H4 | JUNE | vo | When prices in the shops rise too fast, the bank lifts the rate. Borrowing costs more, so people and businesses spend less, and prices slow. It is a brake. |
 | H5 | JUNE | vo | When the economy is too slow, it lowers the rate. The hard part is the delay. It takes a year or more to feel, like steering a very long ship. |
-| H6 | KIT | cam | So when prices go up, they make money cost more, so we buy less, so prices calm down. |
-| H7 | JUNE | cam | That is it. You may keep your modest education. |
+| H6 | TOCK | cam | Checking. Prices go up, so money costs more, so people buy less, so prices calm down. |
+| H7 | JUNE | cam | That is it. Correct on the first wind. |
+| H8 | KIT | cam | He got that faster than I did. |
 
 ## 5. On the calendar
 
+Guest: Pip, the wooden bird who carries the post.
+
 | Line | Host | Shot | Words |
 |---|---|---|---|
-| K1 | KIT | cam | On the calendar. This Saturday night in the Netherlands is Sinterklaas. Children leave a shoe by the door with a carrot in it for his horse, and wake up to presents. |
-| K2 | KIT | vo | The classic gift is your own initial, made of chocolate. So if Sully were Dutch, on Sunday morning he'd own a large chocolate S and have no teeth to eat it with. |
-| K3 | JUNE | vo | This week in history. On the third of December 1854, at Ballarat, up the road from Melbourne, gold miners and government troops fought at the Eureka Stockade. |
-| K4 | JUNE | vo | The miners objected to a costly licence and to having no vote. They lost the fight. Within a year came a miner's right, costing 1 pound, and it carried a vote. |
-| K5 | KIT | vo | So if Sully had been five months old on the goldfields then, he'd have lived in a tent, and his dad couldn't vote. By age two, his dad could, by secret ballot. |
-| K6 | JUNE | vo | On the same date in 1992, an engineer in England sent the first text message. It said Merry Christmas. The man who got it was at a party and never replied. |
-| K7 | KIT | cam | Thirty-four years on, still the most relatable thing in the history of technology. |
+| K1 | PIP | cam | On the calendar. I'm Pip. I carry the post. This Saturday night in the Netherlands is Sinterklaas. Children leave a shoe by the door, with a carrot in it for his horse. |
+| K2 | PIP | vo | In the morning there are presents. The classic one is your own initial, made of chocolate. So a Dutch Sully would wake up owning a large chocolate S. |
+| K3 | KIT | cam | And no teeth to eat it with. Tragic. |
+| K4 | JUNE | vo | This week in history. On the third of December 1854, at Ballarat, up the road from Melbourne, gold miners and government troops fought at the Eureka Stockade. |
+| K5 | JUNE | vo | The miners objected to a costly licence and to having no vote. They lost the fight. Within a year came a miner's right, costing 1 pound, and it carried a vote. |
+| K6 | KIT | vo | So if Sully had been five months old on the goldfields then, he'd have lived in a tent, and his dad couldn't vote. By age two, his dad could, by secret ballot. |
+| K7 | JUNE | vo | On the same date in 1992, an engineer in England sent the first text message. It said Merry Christmas. The man who got it was at a party and never replied. |
+| K8 | KIT | cam | Thirty-four years on, still the most relatable thing in the history of technology. |
 
 ## 6. Quick round
 
@@ -101,7 +107,7 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 | Line | Host | Shot | Words |
 |---|---|---|---|
 | N1 | KIT | cam | Sully. It's Kit. You're 18, it's 2044, and I'm probably missing an eye by now. Worth it. |
-| N2 | KIT | cam | This was the week we started counting down to your first big trip. Japan, at eight months old. You won't remember it. I will. |
+| N2 | KIT | cam | This was the week you had two trips ahead of you. Christmas somewhere sunny up north with your grandparents, then Japan at eight months old. You won't remember either. I will. |
 | N3 | KIT | cam | It was also the week house prices fell, and half of Melbourne cheered and the other half didn't. I hope you know which half you're in by now, and that you've got a key. |
 | N4 | KIT | cam | And up the road, 172 years earlier, some miners lost a fight and won the argument. Remember that one. It happens more often than you'd think. |
 | N5 | JUNE | cam | That's the week. I'm June. |
@@ -142,5 +148,5 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 | A2 | That the United States and Mexico lost their status came from last month's research, read through news outlets, not the regional health body itself |
 | A4 | The 125 and 30 case counts are as at 16 November, read from a secondary outlet; the government dashboard would not load |
 | B5 | The governor's remark was read as a report, not a quotation |
-| K3 to K5 | The 1 pound miner's right and its vote are sourced. The secret ballot became Victorian law in 1856; other colonies passed theirs within months, so the script does not claim Victoria was first |
+| K4 to K6 | The 1 pound miner's right and its vote are sourced. The secret ballot became Victorian law in 1856; other colonies passed theirs within months, so the script does not claim Victoria was first |
 | Q2 | The kinder commitment rests on one trade outlet reporting election promises, not a decision by the new government |
