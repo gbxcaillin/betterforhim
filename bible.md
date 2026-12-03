@@ -118,6 +118,15 @@ Lesson: Nano Banana Pro paints a white paper border on "gouache painting" prompt
 
 Each host speaks a 15 second cut of the approved line, image2video from the approved still, 720p, on two models: Vivix W1 (75 credits a clip) and Wan 3.0 standard (600 credits a clip). Vivix W1 tops out at 15 seconds a clip, so an episode on it is about 80 clips.
 
+Results (checked by frame strip, loudness and transcription; voice quality still to be judged by ear):
+
+| Clip | OpenArt resource | Words | Picture | Loudness |
+|---|---|---|---|---|
+| June, Vivix W1 | `8HL2tBLGRs3bb3YgyPuo` | Exact | Drifts: mic arm changes, a glass and a monitor appear, reframes near the end | -16.0 LUFS |
+| Kit, Vivix W1 | `C5hmFR5FMOFrQBzEtWUQ` | Exact | Stable | -14.5 LUFS |
+| June, Wan 3.0 | `R27GIjkXg38Ctxg9wp10` | Exact | Stable | -7.0 LUFS, needs turning down |
+| Kit, Wan 3.0 | `6bXYy05v9JLlqiFKgOUe` | Exact | Stable | -7.0 LUFS, needs turning down |
+
 ## Open items
 
 - Choose the dialogue model from the audition clips.
