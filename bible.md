@@ -102,6 +102,8 @@ Stylised editorial illustration: warm, hand-painted, slightly textured, soft eve
 
 ## Production pipeline
 
+The working procedure is in `PRODUCTION.md`. In outline:
+
 1. Research the week and pick stories against the mix rule.
 2. Script, then sign-off before anything is recorded.
 3. Voices in ElevenLabs, one saved voice per host, reused every episode.
@@ -220,8 +222,7 @@ Working conclusion: one model has to make every spoken line or each host ends up
 ## Open items
 
 - Confirm by ear that the Wan voices differ from the Vivix ones.
-- Build the generate, check and re-roll loop for on-camera lines.
-- Research and script the pilot.
+- Sign off the pilot story list and script.
 
 ### Audition lines (approved)
 

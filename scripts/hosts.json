@@ -1,0 +1,16 @@
+{
+  "june": {
+    "name": "June Hartwell",
+    "still": "stills/june.jpg",
+    "pitch_hz": 198,
+    "words_per_second": 2.4,
+    "openart": {"image": "JSah5PrmlEejl8yLjtaM", "video": "c2uks69o75AQquS5M0DT", "voice": "22RdlBBufAdbGuqAoPad"}
+  },
+  "kit": {
+    "name": "Kit Navarro",
+    "still": "stills/kit.jpg",
+    "pitch_hz": 133,
+    "words_per_second": 2.6,
+    "openart": {"image": "67OX8YsiGCdW8yvblDoT", "video": "ZPUtcJlUaybhUJMPrbbU", "voice": "muWq0rmNSgz23t1UXFoW"}
+  }
+}
