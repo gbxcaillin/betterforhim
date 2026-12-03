@@ -70,7 +70,9 @@ def main(plan_path, out):
             af = (f"loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=in:d=0.03,afade=t=out:st={d - 0.06:.3f}:d=0.06"
                   f",apad=pad_dur={GAP}")
             if step["shot"] == "cam":
-                vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
+                # "flip" mirrors a take the model drew the wrong way round
+                vf = (("hflip," if step.get("flip") else "") +
+                      f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
                       f",tpad=stop_mode=clone:stop_duration={GAP},format=yuv420p")
                 if step.get("banner"):
                     bw = 90 + 23 * len(step["banner"])

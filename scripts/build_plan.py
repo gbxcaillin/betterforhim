@@ -29,6 +29,8 @@ def main(ep, work):
             if host not in seen:
                 step["name"] = NAMES[host]
                 seen.add(host)
+            if lid in d.get("flip", []):
+                step["flip"] = True
             if lid in d.get("verdict", {}):
                 step["card"] = d["verdict"][lid]
         plan.append(step)

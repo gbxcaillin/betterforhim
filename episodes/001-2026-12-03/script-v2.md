@@ -37,7 +37,7 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 
 | Line | Host | Shot | Words |
 |---|---|---|---|
-| B1 | JUNE | cam | Story two is the roof over his head. This week the property analysts Cotality reported that Australian home values fell 1.7 percent in November alone. |
+| B1 | JUNE | cam | Story two is the roof over his head. This week Cotality, the property analysts, reported that Australian home values fell 1.7 percent in November alone. |
 | B2 | JUNE | vo | They are down 8.5 percent since April. Cotality calls it the largest and fastest fall since it began counting in the 1980s. |
 | B2b | JUNE | vo | Melbourne is down 8.6 percent over the year. |
 | B3 | JUNE | vo | Rents have not fallen, but they have nearly stopped rising, and more rental homes are sitting empty than a year ago. |
@@ -67,7 +67,7 @@ Guest: Tock, the wind-up tin robot.
 | H5 | JUNE | vo | When prices in the shops climb too fast, the bank lifts the rate. Borrowing costs more, so we all spend a little less, and prices settle. It's a brake. |
 | H6 | TOCK | cam | Checking. Prices go up, so money costs more, so people buy less, so prices calm down. |
 | H7 | JUNE | cam | That's it exactly, Tock. Correct on the first turn of the key. Clever thing. |
-| H8 | KIT | cam | He got that faster than I did. |
+| H8 | KIT | cam | Huh. He got that faster than I did, and I had a head start. |
 | H9 | JUNE | cam | Now, I can hear Pip tapping at the window. Pip, what's on the calendar this week? |
 
 ## 5. On the calendar
@@ -96,7 +96,7 @@ Guest: Pip, the wooden bird who carries the post.
 | Q2 | JUNE | vo | One. Victoria has a new government after Saturday's election. One commitment, reported by a trade paper, holds funded kindergarten at 15 hours a week. The earlier plan grew to 30. |
 | Q3 | KIT | vo | An election is who decides, not what's decided. But this one has his year on it. He reaches kindergarten around 2030. Reach: direct. Direction: unknown until it's law. Confidence: low. |
 | Q4 | JUNE | vo | Two. The head of the A I company Anthropic proposed a law making such companies pause before one system helps build the next. This programme is made with A I tools. |
-| Q5 | KIT | vo | Australia announced its own A I safety regulator last month. Reach: direct. When: school years. Direction: unknown. Nobody knows what his classroom looks like yet, including me. |
+| Q5 | KIT | vo | Australia announced its own A I safety regulator last month. Reach: direct. When: his school years. Direction: unknown. Nobody knows what his classroom looks like yet, including me. |
 | Q6 | JUNE | vo | Three. Poland asked NATO to stop Russian missiles before they land in Europe, after some fell on its soil last month. The alliance did not agree on an answer. |
 | Q7 | KIT | vo | It is a long way from Melbourne, and it is serious. Reach: indirect. Direction: unknown. Confidence: low. June, tell me something good. |
 
