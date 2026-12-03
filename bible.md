@@ -32,12 +32,12 @@ Fact and interpretation never come from the same voice.
 
 ### June Hartwell: "What happened"
 
-- Retired wire-desk editor, sixties. Named for his birth month.
+- Retired wire-desk editor, sixties, and the grandmother of the shelf. Named for his birth month.
 - Lens: past and present. What is confirmed, what is only claimed, whether it has happened before.
-- Manner: dry, precise, unhurried. Removes adjectives. Attributes every claim.
+- Manner (changed 3 December 2026): warm, motherly and nurturing. She is still exact about facts and still attributes every claim, but she tells them the way a grandmother tells a child something true: gently, with a smile, never as a newsreader. She praises a good question and softens hard news without bending it.
 - Line she returns to: "What do we actually know?"
-- Flaw: sceptical to the point of dismissing things. Kit pulls her back.
-- Voice direction: woman in her sixties, low, dry, unhurried, measured newsroom delivery, a little warmth under the reserve. Accent: neutral international English, not strongly regional.
+- Flaw: she can be over-careful, and slow to say a thing matters. Kit pulls her along.
+- Voice direction: woman in her sixties, low and warm, motherly, smiling as she talks, conversational and flowing with no long pauses. Accent: neutral international English, not strongly regional.
 
 ### Kit Navarro: "What it means for him"
 
@@ -72,10 +72,10 @@ Rules:
 ### Pip: On the calendar
 
 - A small painted wooden bird with a canvas satchel of blank postcards. She carries the post, so she knows what day it is everywhere.
-- Manner: brisk, cheerful, loves a detail. Opens with "On the calendar."
+- Manner: bubbling over. She cannot wait to tell you, interrupts herself, and treats every fun fact as the best one yet. Opens with "On the calendar!"
 - She brings the special day somewhere in the world. June keeps this week in history, and Kit keeps "if Sully had been this age then".
 - Ageing: the paint wears at the beak and wing tips, the satchel frays and fills.
-- Voice direction: a woman in her forties, bright, brisk and cheerful, a storyteller's lift. Accent: neutral international English.
+- Voice direction: a woman in her forties, bright, quick and delighted, almost laughing, excited to share. Accent: neutral international English.
 
 ### Souvenir toys
 
@@ -269,6 +269,16 @@ Wan 3.0 element2video, standard, 720p, still as Image 1 and the voice as Audio 1
 Wan holds the picture (eight clips out of eight so far) and says the words, but it does not hold the voice: pitch is about 10% off the reference on both hosts, and it also differs from Wan's own earlier clips (June 172 Hz, Kit 136 Hz). Vivix W1 stays within 3 Hz of the reference. To be confirmed by ear.
 
 Working conclusion: one model has to make every spoken line or each host ends up with two voices. That model is Vivix W1. On-camera shots are Vivix W1 with the picture check and re-rolls; voice-over is Vivix W1 audio only.
+
+## Tone and pace (3 December 2026)
+
+The first guest sample was accurate but dry. The fix, which applies to every segment:
+
+1. Write conversation, not alternating paragraphs. Most lines are 10 to 28 words. Hosts react, interrupt, tease and thank each other by name.
+2. No line is only information. Each one has an attitude: delight, sympathy, mock outrage, pride.
+3. Every voice prompt names the feeling as well as the voice, and ends "no long pauses".
+4. Size a clip to its line with half a second to spare, not a full second.
+5. In the cut, 0.15 seconds between lines, and pauses inside voice-over lines are trimmed to a quarter of a second.
 
 ## Guest toy sample (3 December 2026)
 

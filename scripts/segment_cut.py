@@ -15,7 +15,7 @@ generated.
 """
 import json, os, re, subprocess, sys, tempfile
 
-W, H, FPS, GAP = 1280, 720, 30, 0.35
+W, H, FPS, GAP = 1280, 720, 30, 0.15
 SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf"
 CREAM, TEAL = "0xF3EAD3", "0x12343B"
 ENC = ["-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
@@ -71,8 +71,15 @@ def main(plan_path, out):
                            f":x=80:y=h-122:enable='between(t,0.4,3.4)'")
                 run("-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", src, "-vf", vf, "-af", af, *ENC, p)
             else:
-                run("-loop", "1", "-i", f"{base}/{step['still']}", "-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", src,
-                    "-map", "0:v", "-map", "1:a", "-t", f"{d + GAP:.3f}", "-vf", push(d + GAP), "-af", af, *ENC, p)
+                # voice only: squeeze pauses inside the line, then fit the picture to what is left
+                wav = f"{tmp}/a{n:02d}.wav"
+                run("-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", src, "-vn", "-af",
+                    "silenceremove=stop_periods=-1:stop_duration=0.4:stop_silence=0.25:stop_threshold=-38dB"
+                    f",loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=in:d=0.03,apad=pad_dur={GAP}", "-ar", "48000", "-ac", "2", wav)
+                d2 = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav],
+                                          capture_output=True, text=True).stdout)
+                run("-loop", "1", "-i", f"{base}/{step['still']}", "-i", wav,
+                    "-map", "0:v", "-map", "1:a", "-t", f"{d2:.3f}", "-vf", push(d2), *ENC, p)
         parts.append(p)
     lst = f"{tmp}/all.txt"
     open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))

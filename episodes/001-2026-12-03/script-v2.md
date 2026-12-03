@@ -58,12 +58,12 @@ Guest: Tock, the wind-up tin robot.
 | Line | Host | Shot | Words |
 |---|---|---|---|
 | H1 | TOCK | cam | Query. June said the bank raised its rate. I am a tin robot with one key and no savings. What is an interest rate? |
-| H2 | JUNE | vo | It is the price of borrowing money. Borrow 100 dollars for a year at 5 percent, and you give back 105. The extra 5 is rent on the money. |
-| H3 | JUNE | vo | The Reserve Bank sets one rate, the cash rate, for money that banks lend each other overnight. Every other rate in the country, home loans included, follows it up and down. |
-| H4 | JUNE | vo | When prices in the shops rise too fast, the bank lifts the rate. Borrowing costs more, so people and businesses spend less, and prices slow. It is a brake. |
-| H5 | JUNE | vo | When the economy is too slow, it lowers the rate. The hard part is the delay. It takes a year or more to feel, like steering a very long ship. |
+| H2 | JUNE | vo | Oh, good question, Tock. It's the price of borrowing money. Borrow 100 dollars for a year at 5 percent, and you give back 105. |
+| H3 | TOCK | cam | And the extra 5? |
+| H4 | JUNE | vo | That's rent, on the money. Now, the Reserve Bank sets one rate for the whole country, and every other rate follows it. Home loans too. |
+| H5 | JUNE | vo | When prices in the shops climb too fast, the bank lifts the rate. Borrowing costs more, so we all spend a little less, and prices settle. It's a brake. |
 | H6 | TOCK | cam | Checking. Prices go up, so money costs more, so people buy less, so prices calm down. |
-| H7 | JUNE | cam | That is it. Correct on the first turn of the key. |
+| H7 | JUNE | cam | That's it exactly, Tock. Correct on the first turn of the key. Clever thing. |
 | H8 | KIT | cam | He got that faster than I did. |
 
 ## 5. On the calendar
@@ -72,14 +72,17 @@ Guest: Pip, the wooden bird who carries the post.
 
 | Line | Host | Shot | Words |
 |---|---|---|---|
-| K1 | PIP | cam | On the calendar. I'm Pip. I carry the post. This Saturday night in the Netherlands is Sinterklaas. Children leave a shoe by the door, with a carrot in it for his horse. |
-| K2 | PIP | vo | In the morning there are presents. The classic one is your own initial, made of chocolate. So a Dutch Sully would wake up owning a large chocolate S. |
-| K3 | KIT | cam | And no teeth to eat it with. Tragic. |
-| K4 | JUNE | vo | This week in history. On the third of December 1854, at Ballarat, up the road from Melbourne, gold miners and government troops fought at the Eureka Stockade. |
-| K5 | JUNE | vo | The miners objected to a costly licence and to having no vote. They lost the fight. Within a year came a miner's right, costing 1 pound, and it carried a vote. |
-| K6 | KIT | vo | So if Sully had been five months old on the goldfields then, he'd have lived in a tent, and his dad couldn't vote. By age two, his dad could, by secret ballot. |
-| K7 | JUNE | vo | On the same date in 1992, an engineer in England sent the first text message. It said Merry Christmas. The man who got it was at a party and never replied. |
-| K8 | KIT | cam | Thirty-four years on, still the most relatable thing in the history of technology. |
+| K1 | PIP | cam | Oh, oh, on the calendar! I'm Pip, I carry the post, and I have a good one. This Saturday night in the Netherlands is Sinterklaas! |
+| K2 | PIP | vo | Children leave a shoe by the door with a carrot in it. The carrot is for his horse! And in the morning, the shoe is full of presents. |
+| K3 | KIT | cam | Hang on. The horse gets a carrot and the kids get presents? Good deal for everybody. |
+| K4 | PIP | cam | It gets better! The classic present is your own initial, made of chocolate. So a Dutch Sully would wake up to a great big chocolate S! |
+| K5 | KIT | cam | And no teeth to eat it with. Tragic. |
+| K6 | JUNE | cam | Thank you, Pip. Now, a story from just up the road. This very day in 1854, at Ballarat, gold miners stood up to the government at the Eureka Stockade. |
+| K7 | JUNE | vo | They were cross about two things, a costly licence and no vote. They lost the fight, poor things. But within a year they had a vote, for 1 pound. |
+| K8 | KIT | vo | So picture Sully at five months old on the goldfields. He's in a tent, and his dad can't vote. By the time he's two, his dad can. By secret ballot! |
+| K9 | JUNE | vo | And one more, because I like it. On this date in 1992, an engineer in England sent the very first text message. It said Merry Christmas. |
+| K10 | JUNE | cam | And the man who got it was at a party, dear. He never replied. |
+| K11 | KIT | cam | Thirty-four years on, still the most relatable thing in the history of technology. |
 
 ## 6. Quick round
 
@@ -148,5 +151,5 @@ Guest: Pip, the wooden bird who carries the post.
 | A2 | That the United States and Mexico lost their status came from last month's research, read through news outlets, not the regional health body itself |
 | A4 | The 125 and 30 case counts are as at 16 November, read from a secondary outlet; the government dashboard would not load |
 | B5 | The governor's remark was read as a report, not a quotation |
-| K4 to K6 | The 1 pound miner's right and its vote are sourced. The secret ballot became Victorian law in 1856; other colonies passed theirs within months, so the script does not claim Victoria was first |
+| K6 to K8 | The 1 pound miner's right and its vote are sourced. The secret ballot became Victorian law in 1856; other colonies passed theirs within months, so the script does not claim Victoria was first |
 | Q2 | The kinder commitment rests on one trade outlet reporting election promises, not a decision by the new government |
