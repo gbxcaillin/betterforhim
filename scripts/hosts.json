@@ -43,20 +43,22 @@
   },
   "tock": {
     "name": "Tock (wind-up tin robot, How it works)",
-    "still": "stills/toys/tock-studio.jpg",
+    "still": "stills/toys/tock.jpg",
     "pitch_hz": 158,
     "words_per_second": 2.5,
     "openart": {
-      "image": "MZBG6YA7Cn4wLMZ5U4Bd"
+      "image": "MMErX8oTlojGqYPmNSRO",
+      "voice": "GCuUTnvx9GfhPFuOPXl3"
     }
   },
   "pip": {
     "name": "Pip (wooden postal bird, On the calendar)",
-    "still": "stills/toys/pip-studio.jpg",
+    "still": "stills/toys/pip.jpg",
     "pitch_hz": 208,
     "words_per_second": 2.6,
     "openart": {
-      "image": "RlXgRFPdZXCpUBOQ7IYA"
+      "image": "S6LOz1rwPE1GIM5xRcFZ",
+      "voice": "iuHVTMQcTuBtND7UcEb6"
     }
   }
 }
