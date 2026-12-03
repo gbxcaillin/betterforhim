@@ -1,6 +1,6 @@
 # Episode 001, version 2: week of 30 November to 3 December 2026
 
-Status: test script in the short format, for sign-off. Nothing has been recorded.
+Status: approved for recording on 3 December 2026. Spoken figures, directions and pictures for each line are in `direction.json`.
 
 What changed from version 1: about 12 minutes instead of 19, two main stories instead of three, scored for a child in Melbourne, the toys presenting, a How it works segment with Tock the robot, an On the calendar segment with Pip the bird, and no counts of people dying. Version 1 stays in `script.md` for comparison.
 
@@ -21,14 +21,14 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 |---|---|---|---|
 | A1 | JUNE | cam | What do we actually know? On Monday, Australia's Centre for Disease Control confirmed the country has kept its status as free of measles, along with 28 others in our region. |
 | A2 | JUNE | vo | That is not true everywhere. Last month the United States and Mexico lost the same status after long outbreaks. The World Health Organization says 59 countries had large outbreaks last year. |
-| A3 | JUNE | vo | The long view is better than that sounds. Worldwide, measles does less harm than at any time on record. But vaccination has stopped rising, at 84 percent for a first dose. |
+| A3 | JUNE | vo | The long view is better than that sounds. Worldwide, measles does less harm than at any time ever measured. But vaccination has stopped rising, at 84 percent for a first dose. |
 | A4 | JUNE | vo | Australia has recorded about 125 cases this year, 30 of them in Victoria. And Monday's announcement carried a caution. Childhood vaccination rates here are declining. |
-| A5 | JUNE | vo | Now Japan. Its health institute has counted 582 cases this year, the most since 2019. Most were in spring. Recent weeks have been close to zero. |
+| A5 | JUNE | vo | Now Japan. Its health institute has counted 582 cases this year, the most since 2019. Most were in spring. Recent weeks have been near zero. |
 | A6 | JUNE | cam | So. Safe at home, for now. A busier year where he is going, though it has calmed. Kit. |
 | A7 | KIT | cam | So where is he when this lands? On a plane, at eight months old. This is the first story we've done that comes with a boarding pass. |
 | A8 | KIT | vo | In Australia the first measles dose is given at 12 months. Sully will be eight months old in February. So on the normal timetable, he travels before he has had it. |
 | A9 | KIT | vo | Australia's own health advice covers exactly that. It says families travelling with babies aged 6 to 11 months should talk to their doctor about an early dose. Their wording, not ours. |
-| A10 | KIT | vo | We don't give medical advice from this shelf. But I can read a calendar. The official guidance says to have that conversation at least six weeks before you fly. |
+| A10 | KIT | vo | We don't give medical advice from this shelf. But I do keep a calendar. The official guidance says to have that conversation at least six weeks before you fly. |
 | A11 | KIT | cam | The test. Reach: direct. When: now, and February. Direction: better at home, a little riskier on the road. Confidence: high. |
 | A12 | JUNE | cam | And what would change it? |
 | A13 | KIT | cam | Japan's weekly numbers between now and the trip. If they stay near zero, I relax. I'm a bear. I relax easily. June, what's next? |
@@ -38,9 +38,11 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 | Line | Host | Shot | Words |
 |---|---|---|---|
 | B1 | JUNE | cam | Story two is the roof over his head. This week the property analysts Cotality reported that Australian home values fell 1.7 percent in November alone. |
-| B2 | JUNE | vo | They are down 8.5 percent since April. Cotality calls it the largest and fastest fall since its records began in the 1980s. Melbourne is down 8.6 percent over the year. |
+| B2 | JUNE | vo | They are down 8.5 percent since April. Cotality calls it the largest and fastest fall since it began counting in the 1980s. |
+| B2b | JUNE | vo | Melbourne is down 8.6 percent over the year. |
 | B3 | JUNE | vo | Rents have not fallen, but they have nearly stopped rising, and more rental homes are sitting empty than a year ago. |
-| B4 | JUNE | vo | Why now? Mostly interest rates. The Reserve Bank raised its rate 5 times this year, to 4.85 percent, the highest since 2008. Shop prices are rising 4.9 percent a year. |
+| B4 | JUNE | vo | Why now? Mostly interest rates. The Reserve Bank raised its rate 5 times this year, to 4.85 percent, the highest since 2008. |
+| B4b | JUNE | vo | And shop prices are rising 4.9 percent a year. |
 | B5 | JUNE | vo | People disagree about how much a change to investor tax rules in May also played a part. The bank's own governor is reported as saying both mattered. |
 | B6 | JUNE | cam | The bank's board meets again on Tuesday. All four big banks expect it to leave the rate where it is. Kit. |
 | B7 | KIT | cam | So where is he when this lands? Depends which side of the front door he's on. This is the same news for everyone, and it points in opposite directions. |
@@ -91,8 +93,8 @@ Guest: Pip, the wooden bird who carries the post.
 | Line | Host | Shot | Words |
 |---|---|---|---|
 | Q1 | JUNE | cam | Quick round. Three headlines, a verdict each. Ready, Kit? |
-| Q2 | JUNE | vo | One. Victoria has a new government after Saturday's election. One commitment, reported by a trade paper, holds funded kinder at 15 hours a week. The earlier plan grew to 30. |
-| Q3 | KIT | vo | An election is who decides, not what's decided. But this one has his year on it. He reaches kinder around 2030. Reach: direct. Direction: unknown until it's law. Confidence: low. |
+| Q2 | JUNE | vo | One. Victoria has a new government after Saturday's election. One commitment, reported by a trade paper, holds funded kindergarten at 15 hours a week. The earlier plan grew to 30. |
+| Q3 | KIT | vo | An election is who decides, not what's decided. But this one has his year on it. He reaches kindergarten around 2030. Reach: direct. Direction: unknown until it's law. Confidence: low. |
 | Q4 | JUNE | vo | Two. The head of the A I company Anthropic proposed a law making such companies pause before one system helps build the next. This programme is made with A I tools. |
 | Q5 | KIT | vo | Australia announced its own A I safety regulator last month. Reach: direct. When: school years. Direction: unknown. Nobody knows what his classroom looks like yet, including me. |
 | Q6 | JUNE | vo | Three. Poland asked NATO to stop Russian missiles before they land in Europe, after some fell on its soil last month. The alliance did not agree on an answer. |

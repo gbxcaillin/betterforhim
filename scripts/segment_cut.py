@@ -6,6 +6,7 @@ Usage: segment_cut.py <plan.json> <out.mp4>
 plan.json is a list of steps, run in order, with paths relative to the plan:
   {"clip": "K1-pip.mp4", "shot": "cam", "name": "Pip", "banner": "On the calendar"}
   {"clip": "K2-pip.mp4", "shot": "vo", "still": "shoe2.png"}
+  {"clip": "A11.mp4", "shot": "cam", "card": ["Reach: direct", "When: now", "Direction: better", "Confidence: high"]}
 
 cam keeps the clip's own picture; vo keeps only its voice and plays it over a
 slow push-in on the still. Every clip is trimmed to its speech, levelled to
@@ -36,6 +37,14 @@ def speech(path):
     return max(0.0, a - 0.12), min(dur, b + 0.18)
 
 
+def note(tmp, text):
+    """Words for the screen go through a file, so commas and colons need no escaping."""
+    note.n = getattr(note, "n", 0) + 1
+    path = f"{tmp}/t{note.n:03d}.txt"
+    open(path, "w").write(text)
+    return path
+
+
 def push(seconds):
     return (f"scale={int(W * 1.2)}:-2,zoompan=z='1+0.0005*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
             f":d={int(seconds * FPS) + 2}:s={W}x{H}:fps={FPS},format=yuv420p")
@@ -64,15 +73,23 @@ def main(plan_path, out):
                 vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
                       f",tpad=stop_mode=clone:stop_duration={GAP},format=yuv420p")
                 if step.get("banner"):
-                    bw = 70 + 30 * len(step["banner"])
+                    bw = 90 + 23 * len(step["banner"])
                     vf += (f",drawbox=x=0:y=56:w={bw}:h=76:color={TEAL}@0.82:t=fill:enable='between(t,0.2,3.6)'"
-                           f",drawtext=fontfile={SERIF}:text='{step['banner']}':fontsize=52:fontcolor={CREAM}"
+                           f",drawtext=fontfile={SERIF}:textfile={note(tmp, step['banner'])}:fontsize=52:fontcolor={CREAM}"
                            f":x=40:y=68:enable='between(t,0.2,3.6)'")
                 if step.get("name"):
                     w = 60 + 24 * len(step["name"])
                     vf += (f",drawbox=x=60:y=ih-130:w={w}:h=62:color={TEAL}@0.8:t=fill:enable='between(t,0.4,3.4)'"
-                           f",drawtext=fontfile={SERIF}:text='{step['name']}':fontsize=40:fontcolor={CREAM}"
+                           f",drawtext=fontfile={SERIF}:textfile={note(tmp, step['name'])}:fontsize=40:fontcolor={CREAM}"
                            f":x=80:y=h-122:enable='between(t,0.4,3.4)'")
+                if step.get("card"):
+                    # verdict card: the four lines, set here, on the side the speaker is not sitting
+                    lines = step["card"]
+                    bw, bh = 110 + 14 * max(len(x) for x in lines), 44 + 46 * len(lines)
+                    vf += f",drawbox=x=40:y=150:w={bw}:h={bh}:color={TEAL}@0.86:t=fill:enable='gte(t,0.8)'"
+                    for i, text in enumerate(lines):
+                        vf += (f",drawtext=fontfile={SERIF}:textfile={note(tmp, text)}:fontsize=32:fontcolor={CREAM}"
+                               f":x=66:y={174 + 46 * i}:enable='gte(t,{0.8 + 0.5 * i:.1f})'")
                 run("-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", src, "-vf", vf, "-af", af, *ENC, p)
             else:
                 # voice only: squeeze pauses inside the line, then fit the picture to what is left
