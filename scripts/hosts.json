@@ -33,11 +33,11 @@
   },
   "teddy": {
     "name": "Kit (teddy, look test)",
-    "still": "stills/toys/teddy-studio.jpg",
+    "still": "stills/toys/kit-chair.jpg",
     "pitch_hz": 133,
     "words_per_second": 2.6,
     "openart": {
-      "image": "kTrHj8KqqWEMO0z39G82",
+      "image": "owXy0keJSMq09FNz4nNT",
       "voice": "muWq0rmNSgz23t1UXFoW"
     }
   },

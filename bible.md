@@ -285,7 +285,7 @@ The first guest sample was accurate but dry. The fix, which applies to every seg
 
 `look-test/ep001/guests-sample.mp4`, 2 min 13 s: an excerpt of How it works with Tock, then all of On the calendar with Pip. Cut with `scripts/segment_cut.py` from `look-test/ep001/plan.json`.
 
-- Each toy has its own corner of the same nursery: June and Kit at the desk, Tock on the bookshelf, Pip on the windowsill. Stills are in `stills/toys/`, ids in `scripts/hosts.json`.
+- Each toy has its own corner of the same nursery, and no two share a background: June at the desk by the window, Kit in the green armchair beside the toy chest (he faces left, towards June), Tock on the bookshelf, Pip on the windowsill. Two toys painted in the same seat make a cut look like one vanishing and the other appearing. Stills are in `stills/toys/`, ids in `scripts/hosts.json`.
 - Tock's and Pip's voices were made by letting Vivix W1 invent a voice from the written direction on one line, then using that clip's audio as the voice reference for every later line.
 - Long guest lines invite invented cutaways. Pip's 14 second line needed three takes; the prompt that held says the shot is static, nothing enters the frame and nothing she describes is shown.
 - June's pitch read 178 to 190 Hz on these lines against a 198 Hz reference. The reference figure looks high; re-measure it across the accepted clips before the next recording.
