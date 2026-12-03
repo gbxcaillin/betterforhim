@@ -62,16 +62,19 @@ Every story closes with the same four lines, spoken by Kit and shown on a card:
 | # | Segment | Length | Who leads |
 |---|---|---|---|
 | 1 | Cold open: the week in two sentences | 0:40 | June |
-| 2 | Main story one: facts, projection, verdict | 2:45 | June, then Kit |
-| 3 | Main story two | 2:45 | June, then Kit |
-| 4 | How it works: one idea behind this week's news, explained plainly | 2:00 | Kit asks, June explains |
-| 5 | Quick round: three headlines, one line and a verdict each | 1:30 | Both |
-| 6 | One good-news story, scored the same way | 1:00 | Both |
-| 7 | Note to Sully: one thing from this week, addressed to him at 18 | 0:45 | Alternates |
+| 2 | Main story one: facts, projection, verdict | 2:30 | June, then Kit |
+| 3 | Main story two | 2:30 | June, then Kit |
+| 4 | How it works: one idea behind this week's news, explained plainly | 1:45 | Kit asks, June explains |
+| 5 | On the calendar: a special day somewhere this week, and this week in history | 1:30 | Kit, then June |
+| 6 | Quick round: three headlines, one line and a verdict each | 1:15 | Both |
+| 7 | One good-news story, scored the same way | 1:00 | Both |
+| 8 | Note to Sully: one thing from this week, addressed to him at 18 | 0:45 | Alternates |
 
 The earlier 20 minute template (three main stories, five quick headlines, no explainer) was used for episode 001 and the four back issues.
 
 **How it works** is the teaching part. It takes one idea a main story depends on and explains it so a curious twelve year old could follow: what an interest rate is, how a vaccine protects people who have not had it, what inflation measures, how a bill becomes a law. No news in it, no verdict, one everyday comparison, and it should still be true in ten years.
+
+**On the calendar** is the light part, in two halves. First, a day being marked somewhere in the world this week (a national day, a festival, a children's custom): what it is, and what a child his age would be doing if he were there. Second, something that happened in this week in history, told through one question: if Sully had been this same age then, what would it have meant for him? Prefer Melbourne, Victoria and the places he is travelling to. It may be funny. It is never a list of dates.
 
 ### On camera and voice-over (approved 3 December 2026)
 
@@ -82,6 +85,7 @@ Hosts are on camera, lip-synced, for about 40% of the running time. The rest is 
 | Cold open | June's welcome, Kit's introduction | The headline sentences |
 | Main stories | June's first line, the handover to Kit, Kit's verdict | The facts and the projection |
 | How it works | The question and the closing line | The explanation, over simple diagrams drawn in the edit |
+| On the calendar | Kit's opening and June's last line | The day and the history, over illustrations |
 | Quick round | June's intro | The headlines and their verdicts |
 | Good news | The opening line and the verdict | The story |
 | Note to Sullivan | All of it | None |
@@ -101,7 +105,9 @@ Voice-over audio comes from Vivix W1 with the voice reference; its picture is th
 9. Every episode folder keeps its source list beside the script.
 10. Tone (set 3 December 2026). Serious stories are told as serious, without counts of people or children who died and without graphic detail. Say what is happening, how large it is in plain words ("a large outbreak", "the heaviest attack in months"), who is affected and what is being done. Counts of cases, prices, votes and money are fine.
 11. A story whose only content is death or cruelty (an obituary, an atrocity, a disaster toll) is left out unless it changes something for him. At most one grave story among the main two, and never as the last thing before the Note.
-12. Every episode has something to learn (How it works) and something that went right (good news).
+12. Every episode has something to learn (How it works), something light (On the calendar) and something that went right (good news).
+13. Topical, not dry. The hosts may be funny, may tease each other and may enjoy a story. The neutrality is about politics, not personality.
+14. Hard topics are not avoided. If a story will shape his life (war, climate, disease, housing, technology), it runs, told plainly and under rule 10. Leaving a story out because it is uncomfortable is a failure; leaving it out because it does not touch him is the format working.
 
 ## Visual style
 
