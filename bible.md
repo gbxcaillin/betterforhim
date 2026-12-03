@@ -222,7 +222,7 @@ Working conclusion: one model has to make every spoken line or each host ends up
 ## Open items
 
 - Confirm by ear that the Wan voices differ from the Vivix ones.
-- Sign off the pilot story list and script.
+- Sign off the pilot story list, script and storyboard in `episodes/001-2026-12-03/` (mock-up written 3 December 2026; see "To check before recording" in its stories.md).
 
 ### Audition lines (approved)
 
