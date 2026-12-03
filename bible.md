@@ -14,17 +14,21 @@ Sullivan was born in June 2026. The three reference points used on air:
 | Adult, age 18 | 2044 |
 | Age 30 | 2056 |
 
-Sullivan is referred to by first name only. His image, voice, surname, location and any identifying family detail never appear. On screen he is a motif: a growth chart on the studio wall with marks at 5, 18 and 30.
+Sullivan is referred to by first name only, and sometimes as Sully. His image, voice, surname and any identifying family detail never appear. On screen he is a motif: a growth chart on the studio wall with marks at 5, 18 and 30.
+
+**Where he lives (set 3 December 2026):** Melbourne, Australia. The show may say so, at city level and no finer. Every verdict is scored for a child growing up in Melbourne first. He will be well travelled, so a story about a place he is going counts as reaching him: the first trip is Japan in February 2027, when he is about eight months old. Trips are kept in `travel.md`.
 
 ## Format
 
-- Weekly, about 20 minutes, about 3,000 spoken words.
+- Weekly, 10 to 12 minutes, about 1,500 spoken words (shortened from 20 minutes on 3 December 2026).
 - Video podcast, 16:9, illustrated.
-- Two hosts, both fictional. Neither is modelled on a real person.
+- Two hosts, both fictional. Neither is modelled on a real person. On screen they are illustrated toys (see Hosts).
 
 ## Hosts
 
 Fact and interpretation never come from the same voice.
+
+**On screen (approved 3 December 2026):** the hosts are toys on a nursery shelf. June is a cloth grandmother doll; Kit is a young teddy bear. They age and weather slowly as the years pass: the doll fades and is mended, the bear is loved threadbare and patched. Reference stills are in `stills/toys/`. The characters and voices below are unchanged.
 
 ### June Hartwell: "What happened"
 
@@ -57,13 +61,17 @@ Every story closes with the same four lines, spoken by Kit and shown on a card:
 
 | # | Segment | Length | Who leads |
 |---|---|---|---|
-| 1 | Cold open: the week in three sentences | 1:00 | June |
-| 2 | Main story one: facts, projection, verdict | 4:30 | June, then Kit |
-| 3 | Main story two | 4:30 | June, then Kit |
-| 4 | Main story three | 4:30 | June, then Kit |
-| 5 | Quick round: five headlines, one line and a verdict each | 3:00 | Both |
-| 6 | One good-news story, scored the same way | 1:30 | Both |
-| 7 | Note to Sullivan: one thing from this week, addressed to him at 18 | 1:00 | Alternates |
+| 1 | Cold open: the week in two sentences | 0:40 | June |
+| 2 | Main story one: facts, projection, verdict | 2:45 | June, then Kit |
+| 3 | Main story two | 2:45 | June, then Kit |
+| 4 | How it works: one idea behind this week's news, explained plainly | 2:00 | Kit asks, June explains |
+| 5 | Quick round: three headlines, one line and a verdict each | 1:30 | Both |
+| 6 | One good-news story, scored the same way | 1:00 | Both |
+| 7 | Note to Sully: one thing from this week, addressed to him at 18 | 0:45 | Alternates |
+
+The earlier 20 minute template (three main stories, five quick headlines, no explainer) was used for episode 001 and the four back issues.
+
+**How it works** is the teaching part. It takes one idea a main story depends on and explains it so a curious twelve year old could follow: what an interest rate is, how a vaccine protects people who have not had it, what inflation measures, how a bill becomes a law. No news in it, no verdict, one everyday comparison, and it should still be true in ten years.
 
 ### On camera and voice-over (approved 3 December 2026)
 
@@ -71,9 +79,10 @@ Hosts are on camera, lip-synced, for about 40% of the running time. The rest is 
 
 | Segment | On camera | Voice over visuals |
 |---|---|---|
-| Cold open | June's welcome, Kit's introduction | The three headline sentences |
+| Cold open | June's welcome, Kit's introduction | The headline sentences |
 | Main stories | June's first line, the handover to Kit, Kit's verdict | The facts and the projection |
-| Quick round | June's intro | The five headlines and their verdicts |
+| How it works | The question and the closing line | The explanation, over simple diagrams drawn in the edit |
+| Quick round | June's intro | The headlines and their verdicts |
 | Good news | The opening line and the verdict | The story |
 | Note to Sullivan | All of it | None |
 
@@ -85,11 +94,14 @@ Voice-over audio comes from Vivix W1 with the voice reference; its picture is th
 2. Claims are attributed to whoever made them and never adopted as the show's own.
 3. Where a story is contested, the strongest version of each reading is given, in comparable length and tone.
 4. No adjectives of judgement in June's segments. No predictions without a stated confidence in Kit's.
-5. The story mix is fixed: at least one good, one bad and one neutral story among the main three and the good-news slot, and at least two world regions per episode.
+5. The story mix is fixed: at least one good story and one that is not, across the main two and the good-news slot; at least two world regions; and at least one story from Australia or from a place he is about to visit.
 6. "Doesn't touch him" is a valid and common verdict.
 7. No financial, medical or legal advice. The show describes consequences; it does not tell anyone what to do.
 8. Corrections are read at the top of the next episode.
 9. Every episode folder keeps its source list beside the script.
+10. Tone (set 3 December 2026). Serious stories are told as serious, without counts of people or children who died and without graphic detail. Say what is happening, how large it is in plain words ("a large outbreak", "the heaviest attack in months"), who is affected and what is being done. Counts of cases, prices, votes and money are fine.
+11. A story whose only content is death or cruelty (an obituary, an atrocity, a disaster toll) is left out unless it changes something for him. At most one grave story among the main two, and never as the last thing before the Note.
+12. Every episode has something to learn (How it works) and something that went right (good news).
 
 ## Visual style
 
