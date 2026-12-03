@@ -65,6 +65,20 @@ Every story closes with the same four lines, spoken by Kit and shown on a card:
 | 6 | One good-news story, scored the same way | 1:30 | Both |
 | 7 | Note to Sullivan: one thing from this week, addressed to him at 18 | 1:00 | Alternates |
 
+### On camera and voice-over (approved 3 December 2026)
+
+Hosts are on camera, lip-synced, for about 40% of the running time. The rest is their voices over story visuals, title cards and the verdict card.
+
+| Segment | On camera | Voice over visuals |
+|---|---|---|
+| Cold open | June's welcome, Kit's introduction | The three headline sentences |
+| Main stories | June's first line, the handover to Kit, Kit's verdict | The facts and the projection |
+| Quick round | June's intro | The five headlines and their verdicts |
+| Good news | The opening line and the verdict | The story |
+| Note to Sullivan | All of it | None |
+
+Voice-over audio comes from Vivix W1 with the voice reference; its picture is thrown away. Every clip's length is fitted to its line.
+
 ## Editorial rules
 
 1. Every stated fact has two independent sources. Wire services and primary documents first.
