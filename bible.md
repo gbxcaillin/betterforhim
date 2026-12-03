@@ -157,10 +157,23 @@ Silent host loops on Wan 3.0 image2video, 720p, standard, start frame and end fr
 
 All four held the framing and the painted look. `scripts/demo_cut.py` cuts them to the four Vivix W1 voice clips with a title, name tags and a verdict card: 62 seconds, 1280x720, yuv420p, -16.2 LUFS.
 
+Verdict on the demo: rejected. Loops cut to separate audio look dubbed, and more loops would not fix it because a loop cannot follow the words. The mouth has to be generated with the speech.
+
+## Anchored lip-sync test (3 December 2026)
+
+Vivix W1 element2video, 15 s, 720p, with three references: the still (Image 1), the stable Wan talking loop (Video 1) and the voice (Audio 1). Prompt opens "Recreate the shot in Video 1 exactly".
+
+| Clip | OpenArt resource | Words | Voice pitch | Picture |
+|---|---|---|---|---|
+| June | `cDp9rxRC6albPsSDloki` | Exact | 197.5 Hz, matches the reference | Stable for the full 15 s |
+| Kit | `2vHI1aZTuxR0ix1hCGeo` | Exact | 133 Hz, matches the reference | Fails: cuts between a hands close-up, a face close-up and a wide of a different room |
+
+One clean take out of two. Vivix W1 gets the voice and words right every time so far; the picture is a coin toss and has to be checked clip by clip.
+
 ## Open items
 
-- Decide between option 1 (loops, no exact lip-sync) and option 2 (lip-synced clips on Wan 3.0) after watching the demo.
-- If option 1: widen the loop kit (two-shot, thinking, reacting, a second talking loop per host) so repeats are not noticeable over 20 minutes.
+- Judge by eye whether June's anchored clip is synced well enough.
+- If yes: measure the keep rate on a larger sample and add an automatic picture check so failed clips are re-rolled.
 
 ### Audition lines (approved)
 
