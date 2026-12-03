@@ -4,13 +4,12 @@
 Usage: segment_cut.py <plan.json> <out.mp4>
 
 plan.json is a list of steps, run in order, with paths relative to the plan:
-  {"title": "On the calendar", "still": "pip-sill.png", "seconds": 2.4}
-  {"clip": "K1-pip.mp4", "shot": "cam", "name": "Pip"}
+  {"clip": "K1-pip.mp4", "shot": "cam", "name": "Pip", "banner": "On the calendar"}
   {"clip": "K2-pip.mp4", "shot": "vo", "still": "shoe2.png"}
 
 cam keeps the clip's own picture; vo keeps only its voice and plays it over a
 slow push-in on the still. Every clip is trimmed to its speech, levelled to
--16 LUFS and followed by a short gap. Titles and name tags are set here, never
+-16 LUFS and followed by a short gap. Segment banners and name tags are set here, never
 generated.
 """
 import json, os, re, subprocess, sys, tempfile
@@ -64,6 +63,11 @@ def main(plan_path, out):
             if step["shot"] == "cam":
                 vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
                       f",tpad=stop_mode=clone:stop_duration={GAP},format=yuv420p")
+                if step.get("banner"):
+                    bw = 70 + 30 * len(step["banner"])
+                    vf += (f",drawbox=x=0:y=56:w={bw}:h=76:color={TEAL}@0.82:t=fill:enable='between(t,0.2,3.6)'"
+                           f",drawtext=fontfile={SERIF}:text='{step['banner']}':fontsize=52:fontcolor={CREAM}"
+                           f":x=40:y=68:enable='between(t,0.2,3.6)'")
                 if step.get("name"):
                     w = 60 + 24 * len(step["name"])
                     vf += (f",drawbox=x=60:y=ih-130:w={w}:h=62:color={TEAL}@0.8:t=fill:enable='between(t,0.4,3.4)'"

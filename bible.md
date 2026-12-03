@@ -279,6 +279,7 @@ The first guest sample was accurate but dry. The fix, which applies to every seg
 3. Every voice prompt names the feeling as well as the voice, and ends "no long pauses".
 4. Size a clip to its line with half a second to spare, not a full second.
 5. In the cut, 0.15 seconds between lines, and pauses inside voice-over lines are trimmed to a quarter of a second.
+6. Handovers. Every segment ends with one character handing to the next by name, in a line of its own or at the end of a line ("Pip, what's on the calendar this week?"). There are no silent title cards: the segment title is a small banner over the new speaker's first words.
 
 ## Guest toy sample (3 December 2026)
 

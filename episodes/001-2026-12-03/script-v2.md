@@ -13,7 +13,7 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 | C1 | JUNE | cam | This is The Sullivan Test, from a shelf in Melbourne. I'm June. Every week we take the news as it happened and ask one thing. Does it reach Sully? |
 | C2 | KIT | cam | I'm Kit. Sully is nearly six months old. He starts school in 2031, he's 18 in 2044 and 30 in 2056. And in February he's off to Japan. |
 | C3 | JUNE | vo | This week. Australia kept its measles free status while other countries lost theirs. And home prices here fell faster than at any time in forty years. |
-| C4 | KIT | cam | Plus a horse that eats carrots out of shoes, a fight over a mining licence, and the first text message ever sent. It's a good one. |
+| C4 | KIT | cam | Plus a horse that eats carrots out of shoes, a fight over a mining licence, and the first text message ever sent. June, start us off. |
 
 ## 2. Main story one: measles, home and away
 
@@ -31,7 +31,7 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 | A10 | KIT | vo | We don't give medical advice from this shelf. But I can read a calendar. The official guidance says to have that conversation at least six weeks before you fly. |
 | A11 | KIT | cam | The test. Reach: direct. When: now, and February. Direction: better at home, a little riskier on the road. Confidence: high. |
 | A12 | JUNE | cam | And what would change it? |
-| A13 | KIT | cam | Japan's weekly numbers between now and the trip. If they stay near zero, I relax. I'm a bear. I relax easily. |
+| A13 | KIT | cam | Japan's weekly numbers between now and the trip. If they stay near zero, I relax. I'm a bear. I relax easily. June, what's next? |
 
 ## 3. Main story two: the roof over his head
 
@@ -50,6 +50,7 @@ Each row is one generated clip. `cam` is the toy on camera with lip-sync, `vo` i
 | B11 | KIT | cam | The test. Reach: direct. When: now for his household, adulthood for him. Direction: mixed, and I mean that. Confidence: medium. |
 | B12 | JUNE | cam | And Tuesday? |
 | B13 | KIT | cam | Tuesday's decision, then the building figures. One tells us about his next year. The other tells us about his thirties. |
+| B14 | KIT | cam | Tock, you've had a question brewing all through that story. I can tell. Go on. |
 
 ## 4. How it works: an interest rate
 
@@ -65,6 +66,7 @@ Guest: Tock, the wind-up tin robot.
 | H6 | TOCK | cam | Checking. Prices go up, so money costs more, so people buy less, so prices calm down. |
 | H7 | JUNE | cam | That's it exactly, Tock. Correct on the first turn of the key. Clever thing. |
 | H8 | KIT | cam | He got that faster than I did. |
+| H9 | JUNE | cam | Now, I can hear Pip tapping at the window. Pip, what's on the calendar this week? |
 
 ## 5. On the calendar
 
@@ -82,28 +84,29 @@ Guest: Pip, the wooden bird who carries the post.
 | K8 | KIT | vo | So picture Sully at five months old on the goldfields. He's in a tent, and his dad can't vote. By the time he's two, his dad can. By secret ballot! |
 | K9 | JUNE | vo | And one more, because I like it. On this date in 1992, an engineer in England sent the very first text message. It said Merry Christmas. |
 | K10 | JUNE | cam | And the man who got it was at a party. He never wrote back. |
-| K11 | KIT | cam | Thirty-four years on, still the most relatable thing in the history of technology. |
+| K11 | KIT | cam | Thirty-four years on, still the most relatable thing in the history of technology. Right, June. Quick round? |
 
 ## 6. Quick round
 
 | Line | Host | Shot | Words |
 |---|---|---|---|
-| Q1 | JUNE | cam | The quick round. Three headlines, a verdict each. |
+| Q1 | JUNE | cam | Quick round. Three headlines, a verdict each. Ready, Kit? |
 | Q2 | JUNE | vo | One. Victoria has a new government after Saturday's election. One commitment, reported by a trade paper, holds funded kinder at 15 hours a week. The earlier plan grew to 30. |
 | Q3 | KIT | vo | An election is who decides, not what's decided. But this one has his year on it. He reaches kinder around 2030. Reach: direct. Direction: unknown until it's law. Confidence: low. |
 | Q4 | JUNE | vo | Two. The head of the A I company Anthropic proposed a law making such companies pause before one system helps build the next. This programme is made with A I tools. |
 | Q5 | KIT | vo | Australia announced its own A I safety regulator last month. Reach: direct. When: school years. Direction: unknown. Nobody knows what his classroom looks like yet, including me. |
 | Q6 | JUNE | vo | Three. Poland asked NATO to stop Russian missiles before they land in Europe, after some fell on its soil last month. The alliance did not agree on an answer. |
-| Q7 | KIT | vo | It is a long way from Melbourne, and it is serious. Reach: indirect. Direction: unknown. Confidence: low. We'll keep watching it so he doesn't have to. |
+| Q7 | KIT | vo | It is a long way from Melbourne, and it is serious. Reach: indirect. Direction: unknown. Confidence: low. June, tell me something good. |
 
 ## 7. Good news
 
 | Line | Host | Shot | Words |
 |---|---|---|---|
-| G1 | JUNE | cam | The good news, and it is local. Researchers at the Murdoch Children's Research Institute followed thousands of Melbourne children, recruited at their 12 month vaccinations. |
+| G1 | JUNE | cam | I can, and it is local. Researchers at the Murdoch Children's Research Institute followed thousands of Melbourne children, recruited at their 12 month vaccinations. |
 | G2 | JUNE | vo | Food allergy at age six has fallen 31 percent in about a decade, mostly peanut and cashew. It follows a change in advice, to offer those foods in the first year. |
 | G3 | JUNE | vo | The limits. It compares two different groups of children in one city, and milk and egg allergy did not change. Current guidance says around six months, when the baby is ready. |
 | G4 | KIT | cam | Which is his age this month. Reach: direct. When: now. Direction: better. Confidence: high. What he actually eats is for his parents and his nurse, not a bear. |
+| G5 | JUNE | cam | Well said. And Kit, it's your week for the note. Off you go. |
 
 ## 8. Note to Sully
 
