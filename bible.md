@@ -2,6 +2,28 @@
 
 Status: characters, look, name and cadence approved 3 December 2026. Voices and visual kit not yet made.
 
+## Direction change (4 December 2026)
+
+This section overrides anything below that disagrees with it. It comes from two rounds of feedback on the first full cut of episode 001, from Sully's dad and then his mum.
+
+**What the show is now.** Fun facts, good news and cool history, told by a group of Sully's friends who have his interests at heart. It is no longer a news review. Hard news (disease outbreaks, house prices, wars, elections) is out unless it is plainly good news.
+
+**The Sully link replaces the four-question verdict.** Each item still ends by turning to him, but loosely: how did this touch Sully now, how might it touch him later, or how did it shape something about him or for him. One or two spoken sentences, not a form. Reach, When, Direction and Confidence are retired as spoken labels. If a card is used, it is a plain line such as "Why it matters to Sully" with the answer under it, and every on-screen card must make sense to someone who has never seen the show.
+
+**Friends, not presenters** (dad's feedback: "still sounds very AI generated and not conversational enough, tone and pace are off and need to be sped up"; "a group of Sully's friends doing a podcast for him, not as professionals"):
+
+1. They talk to Sully, not about him.
+2. Nobody speaks for more than about eight seconds. Remarks are mostly 5 to 15 words, with cut-ins, reactions and jokes.
+3. All four toys are in the room for the whole episode.
+4. Filler is welcome: "hang on", "wait, really?", a laugh, someone corrected by a friend. A shorter episode is fine.
+5. One figure spoken per item at most; anything else goes on screen.
+6. Kit is loose, not rigid, even when he is working something out. He moves.
+7. Each item needs enough context, spoken or on a card, that it makes sense on its own.
+
+**Segments that carry over:** On the calendar (Pip), this week in history (June), How it works (Tock asks), Good news, and Kit's note to Sully. The two main news stories and the quick round are dropped.
+
+**Making it.** Short remarks are recorded several to a clip, one speaker per clip, and cut apart by their words (`scripts/chat_requests.py`, `scripts/chat_cut.py`), because Vivix pads a short line with gibberish. The cut speeds speech up about 6 percent, overlaps cut-ins and lays quiet room tone underneath.
+
 ## Premise
 
 Every story is put to the same question: does this touch Sullivan's life, when, and how sure are we? The hosts assess consequences for one child. They never say who is right. Much of the news will honestly score "doesn't touch him", and the show says so.
