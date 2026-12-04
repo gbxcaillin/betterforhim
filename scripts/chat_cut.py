@@ -5,7 +5,7 @@ Usage: chat_cut.py <chat.txt> <work dir> <out.mp4> [--speed 1.06]
 
 Each clip in <work dir>/clips holds several remarks by one speaker (groups.json).
 The remarks are found by their words (whisper word times), cut out, levelled,
-sped up a little and laid on one timeline in script order: a short gap between
+squeezed (pauses inside a remark are shortened), sped up a little and laid on one timeline in script order: a short gap between
 remarks, a small overlap where the script marks a cut-in (+), and quiet room
 tone underneath so the joins are never dead silence. The picture is the
 speaker's still; this is a sound test, not a lip-synced cut.
@@ -18,24 +18,26 @@ sys.path.insert(0, HERE)
 from check_clip import words
 from chat_requests import read, REF
 
-SR, GAP, OVERLAP = 48000, 0.13, 0.12
+SR, GAP, OVERLAP = 48000, 0.10, 0.12
 
 
-def pcm(path, sr, extra=()):
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, *extra, "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"],
+def pcm(path, sr, extra=(), cut=()):
+    # cut goes before -i: as an output option -t would count time after the pauses are squeezed and run into the next remark
+    raw = subprocess.run(["ffmpeg", "-v", "error", *cut, "-i", path, *extra, "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 
 
 def main(chat, work, out, speed):
     from faster_whisper import WhisperModel
-    model = WhisperModel("base.en", device="cpu", compute_type="int8")
+    model = WhisperModel("small.en", device="cpu", compute_type="int8")
     lines = read(chat)
     hosts = json.load(open(f"{HERE}/hosts.json"))
     tmp = tempfile.mkdtemp()
     takes, weak = {}, []
     for name, idx in json.load(open(f"{work}/groups.json")).items():
         clip = f"{work}/clips/{name}.mp4"
+        # hear the clip with word times, line the words up with the script, and cut between remarks
         segs, _ = model.transcribe(pcm(clip, 16000), word_timestamps=True)
         heard = [(w.word, w.start, w.end) for s in segs for w in s.words]
         got, where = [], []
@@ -47,28 +49,40 @@ def main(chat, work, out, speed):
             for x in words(lines[i]["text"]):
                 want.append(x); owner.append(i)
         hit = {}
-        for b in difflib.SequenceMatcher(None, want, got, autojunk=False).get_matching_blocks():
-            for j in range(b.size):
-                hit.setdefault(owner[b.a + j], []).append(where[b.b + j])
+        for blk in difflib.SequenceMatcher(None, want, got, autojunk=False).get_matching_blocks():
+            for j in range(blk.size):
+                hit.setdefault(owner[blk.a + j], []).append(where[blk.b + j])
+        # words the matcher could not place (figures, misheard names) sit between two remarks:
+        # split them at the longest pause, so each goes with the remark it was said with
+        spans = [(i, min(hit[i]), max(hit[i])) for i in idx if hit.get(i)]
+        edges = [0]
+        for (_, _, la), (_, fb, _) in zip(spans, spans[1:]):
+            edges.append(1 + max(range(la, fb), key=lambda j: heard[j + 1][1] - heard[j][2]))
+        end = spans[-1][2] if spans else 0
+        while end + 1 < len(heard) and heard[end + 1][1] - heard[end][2] < 0.6:
+            end += 1
+        edges.append(end + 1)
+        bounds = {i: (edges[n], edges[n + 1] - 1) for n, (i, _, _) in enumerate(spans)}
         for i in idx:
             n = max(1, len(words(lines[i]["text"])))
             ks = hit.get(i, [])
-            if len(ks) / n < 0.75:
-                weak.append((i, name, len(ks), n))
+            if len(ks) / n < 0.7:
+                weak.append((i, name, f"{len(ks)}/{n} words", 1))
             if not ks:
                 continue
-            a = max(0.0, heard[ks[0]][1] - 0.10)
-            if ks[0] > 0:
-                a = max(a, heard[ks[0] - 1][2] + 0.02)
-            b = heard[ks[-1]][2] + 0.25
-            if ks[-1] + 1 < len(heard):
-                b = min(b, heard[ks[-1] + 1][1] - 0.02)
-            x = pcm(clip, SR, ("-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-af",
+            first, last = bounds[i]
+            a = max(0.0, heard[first][1] - 0.10)
+            b = heard[last][2] + 0.30
+            if last + 1 < len(heard):
+                b = min(b, (heard[last][2] + heard[last + 1][1]) / 2)
+            x = pcm(clip, SR, cut=("-ss", f"{a:.3f}", "-t", f"{b - a:.3f}"), extra=("-af",
+                               "silenceremove=stop_periods=-1:stop_duration=0.25:stop_silence=0.12:stop_threshold=-38dB,"
                                f"atempo={speed},afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse"))
-            rms = np.sqrt((x ** 2).mean()) or 1.0
-            takes[i] = x * min(8.0, 0.09 / rms)
+            if len(x) < SR * 0.1:
+                weak.append((i, name, "empty", 1)); continue
+            takes[i] = x * min(8.0, 0.09 / np.sqrt((x ** 2).mean()))
     for i, name, k, n in weak:
-        print(f"WEAK line {i + 1} ({name}): {k}/{n} words found | {lines[i]['text']}")
+        print(f"WEAK line {i + 1} ({name}): best match {k} | {lines[i]['text']}")
     # timeline
     t, starts = 0.4, {}
     for i, l in enumerate(lines):
