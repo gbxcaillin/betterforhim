@@ -3,22 +3,26 @@
 
 Usage: chat_cut.py <chat.txt> <work dir> <out.mp4> [--speed 1.06]
 
-Each clip in <work dir>/clips holds several remarks by one speaker (groups.json).
+Each clip (video or audio) in <work dir>/clips holds several remarks by one speaker (groups.json).
 The remarks are found by their words (whisper word times), cut out, levelled,
 squeezed (pauses inside a remark are shortened), sped up a little and laid on one timeline in script order: a short gap between
 remarks, a small overlap where the script marks a cut-in (+), and quiet room
 tone underneath so the joins are never dead silence. The picture is the
 speaker's still; this is a sound test, not a lip-synced cut.
 """
-import difflib, json, os, subprocess, sys, tempfile, wave
+import difflib, json, os, re, subprocess, sys, tempfile, wave
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from check_clip import words
 from chat_requests import read, REF
 
 SR, GAP, OVERLAP = 48000, 0.10, 0.12
+
+
+def words(text):
+    # every word counts, number words included: "Two, when?" must stay with its own remark
+    return re.findall(r"[a-z0-9']+", text.lower().replace("’", "'"))
 
 
 def pcm(path, sr, extra=(), cut=()):
@@ -36,7 +40,7 @@ def main(chat, work, out, speed):
     tmp = tempfile.mkdtemp()
     takes, weak = {}, []
     for name, idx in json.load(open(f"{work}/groups.json")).items():
-        clip = f"{work}/clips/{name}.mp4"
+        clip = next(p for p in (f"{work}/clips/{name}.{e}" for e in ("mp4", "mp3", "wav", "m4a")) if os.path.exists(p))
         # hear the clip with word times, line the words up with the script, and cut between remarks
         segs, _ = model.transcribe(pcm(clip, 16000), word_timestamps=True)
         heard = [(w.word, w.start, w.end) for s in segs for w in s.words]
